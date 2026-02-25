@@ -1,0 +1,17 @@
+name: poisoning-attack-env
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.8
+  - numpy
+  - pandas
+  - opencv
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - tensorflow
+  - keras
+  - pip
+  - pip:
+      - opencv-python
